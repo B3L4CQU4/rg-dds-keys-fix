@@ -1,0 +1,6 @@
+id=rg_dds_build_tags
+name=RG DDS keys fix
+version=v1.0
+versionCode=1
+author=B3L4CQ4
+description=При загрузке задаёт ro.build.tags=release-keys для всей системы. Для отмены отключите модуль и перезагрузите устройство.
