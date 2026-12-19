@@ -5,3 +5,5 @@ Configuration:
 - Android 16
 - Stock firmware V1.6.27
 - KernelSU Next v3.4.2
+
+Huge thanks to [bestoko](https://github.com/bestoko/RG-DDS-Root) for providing the patched `init_boot` image!
